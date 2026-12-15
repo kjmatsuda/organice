@@ -3,7 +3,7 @@
   "version": "0.2.0",
   "private": true,
   "engines": {
-    "node": "^20.17.0"
+    "node": "^20.17.0 || ^22.23.3"
   },
   "resolutions": {
     "@babel/core": "^7.16.0"
@@ -46,7 +46,7 @@
   "scripts": {
     "start": "./bin/compile_search_parser.sh && parcel --port 3000",
     "compile-sass": "parcel build src/components/Landing/vendor_css/template.scss",
-    "build": "./bin/compile_search_parser.sh && parcel build --public-url /apps/organice/ && ./bin/convert_start_url.sh",
+    "build": "./bin/compile_search_parser.sh && parcel build --public-url /apps/organice/ && bash ./bin/convert_start_url.sh",
     "test": "./bin/compile_search_parser.sh && jest --env=jsdom",
     "coverage": "./bin/compile_search_parser.sh && jest --env=jsdom --coverage --watchAll=false",
     "eslint": "./node_modules/.bin/eslint --cache .",
